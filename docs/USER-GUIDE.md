@@ -46,6 +46,9 @@ the server packages: `openrcs-<version>-macos-app.dmg` / `.pkg` on macOS
 Linux, `openRCS_<version>_x64-setup.exe` on Windows. It's the server wrapped in
 a menu-bar app. Click **Start server**, then **Open**, and point it at the
 switcher from the Connection view. There's nothing else to install.
+On macOS the app asks for **Local Network** access the first time it opens. Say yes: without it,
+the app can't connect to a switcher. If it's off, the app says so when it starts, and you can
+turn it on in System Settings > Privacy & Security > Local Network.
 
 The interface has a single dark theme, picked for the blacked-out rooms these
 processors live in. The left nav is grouped into **Program** (the things you

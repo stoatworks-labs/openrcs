@@ -15,6 +15,10 @@ Download the `.dmg` / `.pkg` (macOS, universal), `-setup.exe` (Windows) or
 `.deb` / `.rpm` (Linux) from
 [Releases](https://github.com/stoatworks-labs/openrcs/releases).
 
+On macOS the app asks for **Local Network** access the first time it opens. Say yes: without it,
+the app can't connect to a switcher. If it's off, the app says so when it starts, and you can
+turn it on in System Settings > Privacy & Security > Local Network.
+
 ## What it does
 
 - **Network interface** — every bindable IPv4 interface, plus "All interfaces (0.0.0.0)".
@@ -47,7 +51,7 @@ slices, so the one bundle runs on Apple Silicon and Intel alike.
 
 The panel/tray shell is a copy of the reusable
 [av-launcher](https://github.com/stoatworks-labs/av-launcher) (`src/`,
-`src-tauri/src/`, `src-tauri/crates/`), taken at av-launcher `804555c`; only
+`src-tauri/src/`, `src-tauri/crates/`), taken at av-launcher `86f7c69`; only
 `src-tauri/launcher.toml` (config + theme), `tauri.conf.json`, `Info.plist`,
 the icon and the bundled binary are app-specific. Refresh the shell by copying
 those files from a newer av-launcher checkout, not by editing them here.

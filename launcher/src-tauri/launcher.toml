@@ -20,6 +20,11 @@ default_port = 8730
 [inject]
 mode = "args"
 
+# Checked at launch; macOS asks the first time.
+[[permission]]
+kind = "local-network"
+why = "Without it, openRCS cannot connect to a switcher."
+
 # Palette mirrored from openrcs's web UI (near-black + cyan accent).
 [app.theme]
 bg = "#0d1015"
